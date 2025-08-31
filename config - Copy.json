@@ -1,0 +1,18 @@
+{
+  "token": "",
+  "prefix": "",
+  "remote-users": [],
+  "autoreply": {
+    "messages": [""],
+    "channels": [],
+    "users": [""]
+  },
+  "afk": {
+    "enabled": false,
+    "message": "I am AFK!"
+  },
+  "copycat": {
+    "users": []
+},  
+"role_triggers": [""]
+}
